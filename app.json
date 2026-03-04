@@ -17,7 +17,8 @@
       "bundleIdentifier": "com.prashantgulati.allah",
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "Your location is needed to determine Qibla direction and calculate accurate prayer times.",
-        "NSLocationAlwaysUsageDescription": "Your location is needed for background prayer time notifications."
+        "NSLocationAlwaysUsageDescription": "Your location is needed for background prayer time notifications.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
